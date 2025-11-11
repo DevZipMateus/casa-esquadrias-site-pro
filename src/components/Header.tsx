@@ -39,7 +39,7 @@ const Header = () => {
   };
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background shadow-md">
+    <header className="fixed top-0 left-0 right-0 z-50 shadow-md" style={{ backgroundColor: '#22469a' }}>
 
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
@@ -51,35 +51,35 @@ const Header = () => {
           <nav className="hidden md:flex items-center gap-8">
             <button
               onClick={() => scrollToSection("inicio")}
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-white/80 transition-colors font-medium"
             >
               Início
             </button>
             <button
               onClick={() => scrollToSection("sobre")}
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-white/80 transition-colors font-medium"
             >
               Sobre
             </button>
             <button
               onClick={() => scrollToSection("servicos")}
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-white/80 transition-colors font-medium"
             >
               Serviços
             </button>
             <Link
               to="/vitrine"
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-white/80 transition-colors font-medium"
             >
               Vitrine
             </Link>
             <button
               onClick={() => scrollToSection("contato")}
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-white/80 transition-colors font-medium"
             >
               Contato
             </button>
-            <Button asChild className="bg-primary hover:bg-primary/90 text-primary-foreground">
+            <Button asChild className="bg-white hover:bg-white/90 text-[#22469a]">
               <a href="https://wa.me/5511986113020" target="_blank" rel="noopener noreferrer">
                 Orçamento
               </a>
@@ -89,7 +89,7 @@ const Header = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="md:hidden text-foreground"
+            className="md:hidden text-white"
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -97,40 +97,40 @@ const Header = () => {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <nav className="md:hidden py-4 border-t border-border bg-background">
+          <nav className="md:hidden py-4 border-t border-white/20" style={{ backgroundColor: '#22469a' }}>
             <div className="flex flex-col gap-4">
               <button
                 onClick={() => scrollToSection("inicio")}
-                className="text-foreground hover:text-primary transition-colors font-medium text-left"
+                className="text-white hover:text-white/80 transition-colors font-medium text-left"
               >
                 Início
               </button>
               <button
                 onClick={() => scrollToSection("sobre")}
-                className="text-foreground hover:text-primary transition-colors font-medium text-left"
+                className="text-white hover:text-white/80 transition-colors font-medium text-left"
               >
                 Sobre
               </button>
               <button
                 onClick={() => scrollToSection("servicos")}
-                className="text-foreground hover:text-primary transition-colors font-medium text-left"
+                className="text-white hover:text-white/80 transition-colors font-medium text-left"
               >
                 Serviços
               </button>
               <Link
                 to="/vitrine"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="text-foreground hover:text-primary transition-colors font-medium text-left"
+                className="text-white hover:text-white/80 transition-colors font-medium text-left"
               >
                 Vitrine
               </Link>
               <button
                 onClick={() => scrollToSection("contato")}
-                className="text-foreground hover:text-primary transition-colors font-medium text-left"
+                className="text-white hover:text-white/80 transition-colors font-medium text-left"
               >
                 Contato
               </button>
-              <Button asChild className="bg-primary hover:bg-primary/90 text-primary-foreground w-full">
+              <Button asChild className="bg-white hover:bg-white/90 text-[#22469a] w-full">
                 <a href="https://wa.me/5511986113020" target="_blank" rel="noopener noreferrer">
                   Orçamento
                 </a>

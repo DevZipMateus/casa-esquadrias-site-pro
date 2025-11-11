@@ -16,7 +16,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-primary text-primary-foreground">
+    <footer className="text-white" style={{ backgroundColor: '#22469a' }}>
       <div className="container mx-auto px-4 py-12">
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           {/* Sobre */}
@@ -24,7 +24,7 @@ const Footer = () => {
             <div className="flex items-center gap-3 mb-4">
               <img src="/logo.png" alt="Lopes Casa das Esquadrias" className="h-12" />
             </div>
-            <p className="text-primary-foreground/80 text-sm leading-relaxed">
+            <p className="text-white/80 text-sm leading-relaxed">
               A arte de abrir e fechar com qualidade! Fabricação artesanal de esquadrias de alumínio.
             </p>
           </div>
@@ -36,7 +36,7 @@ const Footer = () => {
               <li>
                 <button
                   onClick={() => scrollToSection("inicio")}
-                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors text-sm"
+                  className="text-white/80 hover:text-white transition-colors text-sm"
                 >
                   Início
                 </button>
@@ -44,7 +44,7 @@ const Footer = () => {
               <li>
                 <button
                   onClick={() => scrollToSection("sobre")}
-                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors text-sm"
+                  className="text-white/80 hover:text-white transition-colors text-sm"
                 >
                   Sobre
                 </button>
@@ -52,7 +52,7 @@ const Footer = () => {
               <li>
                 <button
                   onClick={() => scrollToSection("servicos")}
-                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors text-sm"
+                  className="text-white/80 hover:text-white transition-colors text-sm"
                 >
                   Serviços
                 </button>
@@ -60,7 +60,7 @@ const Footer = () => {
               <li>
                 <button
                   onClick={() => scrollToSection("contato")}
-                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors text-sm"
+                  className="text-white/80 hover:text-white transition-colors text-sm"
                 >
                   Contato
                 </button>
@@ -78,7 +78,7 @@ const Footer = () => {
                   href="https://wa.me/5511986113020"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+                  className="text-white/80 hover:text-white transition-colors"
                 >
                   (11) 98611-3020
                 </a>
@@ -87,14 +87,14 @@ const Footer = () => {
                 <Mail className="w-4 h-4 mt-0.5 flex-shrink-0" />
                 <a
                   href="mailto:esquadriaslopes@gmail.com"
-                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+                  className="text-white/80 hover:text-white transition-colors"
                 >
                   esquadriaslopes@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-2 text-sm">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <span className="text-primary-foreground/80">
+                <span className="text-white/80">
                   Rua Serafim Luiz Martins, 102<br />
                   Centro - Embu Guaçu, SP
                 </span>
@@ -107,7 +107,7 @@ const Footer = () => {
             <h3 className="font-semibold text-lg mb-4">Horário</h3>
             <div className="flex items-start gap-2 text-sm mb-6">
               <Clock className="w-4 h-4 mt-0.5 flex-shrink-0" />
-              <span className="text-primary-foreground/80">
+              <span className="text-white/80">
                 Segunda à sexta<br />
                 08h às 17h
               </span>
@@ -117,7 +117,7 @@ const Footer = () => {
               href="https://instagram.com/lopes_esquadrias"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-primary-foreground/80 hover:text-primary-foreground transition-colors text-sm"
+              className="inline-flex items-center gap-2 text-white/80 hover:text-white transition-colors text-sm"
             >
               <Instagram className="w-5 h-5" />
               @lopes_esquadrias
@@ -126,11 +126,11 @@ const Footer = () => {
         </div>
 
         {/* Copyright */}
-        <div className="border-t border-primary-foreground/20 pt-6 text-center">
-          <p className="text-primary-foreground/70 text-sm">
+        <div className="border-t border-white/20 pt-6 text-center">
+          <p className="text-white/70 text-sm">
             © {new Date().getFullYear()} Lopes Casa das Esquadrias. Todos os direitos reservados.
           </p>
-          <p className="text-primary-foreground/60 text-xs mt-2">
+          <p className="text-white/60 text-xs mt-2">
             CNPJ: 35.889.217/0001-89
           </p>
         </div>
