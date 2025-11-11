@@ -38,6 +38,16 @@ const Hero = () => {
               variant="outline"
               className="bg-white/10 text-white border-white/60 hover:bg-white hover:text-primary text-lg px-8 py-6 backdrop-blur-sm"
             >
+              <a href="/vitrine">
+                Ver vitrine
+              </a>
+            </Button>
+            <Button
+              asChild
+              size="lg"
+              variant="outline"
+              className="bg-white/10 text-white border-white/60 hover:bg-white hover:text-primary text-lg px-8 py-6 backdrop-blur-sm"
+            >
               <a href="#servicos">
                 Nossos serviços
               </a>
