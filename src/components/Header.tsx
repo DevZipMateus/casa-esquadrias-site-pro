@@ -1,10 +1,13 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
+import { Link, useLocation } from "react-router-dom";
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const location = useLocation();
+  const isVitrinePage = location.pathname === "/vitrine";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -15,6 +18,12 @@ const Header = () => {
   }, []);
 
   const scrollToSection = (id: string) => {
+    // Se estiver na página vitrine, redireciona para home primeiro
+    if (isVitrinePage) {
+      window.location.href = `/#${id}`;
+      return;
+    }
+    
     const element = document.getElementById(id);
     if (element) {
       const headerOffset = 80;
@@ -59,6 +68,12 @@ const Header = () => {
             >
               Serviços
             </button>
+            <Link
+              to="/vitrine"
+              className="text-foreground hover:text-primary transition-colors font-medium"
+            >
+              Vitrine
+            </Link>
             <button
               onClick={() => scrollToSection("contato")}
               className="text-foreground hover:text-primary transition-colors font-medium"
@@ -103,6 +118,13 @@ const Header = () => {
               >
                 Serviços
               </button>
+              <Link
+                to="/vitrine"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="text-foreground hover:text-primary transition-colors font-medium text-left"
+              >
+                Vitrine
+              </Link>
               <button
                 onClick={() => scrollToSection("contato")}
                 className="text-foreground hover:text-primary transition-colors font-medium text-left"
