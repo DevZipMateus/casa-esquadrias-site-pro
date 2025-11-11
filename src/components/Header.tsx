@@ -47,8 +47,8 @@ const Header = () => {
             <img 
               src="/logo.png" 
               alt="Lopes Casa das Esquadrias" 
-              className="h-14 w-auto object-contain"
-              style={{ minHeight: '56px' }}
+              className="h-20 w-auto object-contain"
+              style={{ minHeight: '80px' }}
             />
           </div>
 
