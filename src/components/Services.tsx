@@ -1,4 +1,8 @@
 import { DoorOpen, Frame, Settings, Ruler } from "lucide-react";
+import portaAluminio from "@/assets/porta-aluminio.jpg";
+import janelaAluminio from "@/assets/janela-aluminio.jpg";
+import trabalhoArtesanal from "@/assets/trabalho-artesanal.jpg";
+import sobMedida from "@/assets/sob-medida.jpg";
 
 const Services = () => {
   const services = [
@@ -6,21 +10,25 @@ const Services = () => {
       icon: DoorOpen,
       title: "Portas de alumínio",
       description: "Portas de alumínio sob medida e personalizadas para seu projeto",
+      image: portaAluminio,
     },
     {
       icon: Frame,
       title: "Janelas de alumínio",
       description: "Janelas com design moderno e funcional para sua residência",
+      image: janelaAluminio,
     },
     {
       icon: Ruler,
       title: "Medidas sob medida",
       description: "Produtos fabricados nas medidas exatas do seu projeto",
+      image: trabalhoArtesanal,
     },
     {
       icon: Settings,
       title: "Produtos personalizados",
       description: "Esquadrias customizadas de acordo com suas preferências",
+      image: sobMedida,
     },
   ];
 
@@ -43,13 +51,23 @@ const Services = () => {
             return (
               <div
                 key={index}
-                className="p-6 bg-card rounded-lg border border-border hover:border-primary transition-all hover:shadow-lg group"
+                className="group relative overflow-hidden rounded-lg border border-border hover:border-primary transition-all hover:shadow-lg bg-card"
               >
-                <div className="inline-flex items-center justify-center w-14 h-14 rounded-lg bg-primary/10 mb-4 group-hover:bg-primary group-hover:scale-110 transition-all">
-                  <Icon className="w-7 h-7 text-primary group-hover:text-primary-foreground transition-colors" />
+                <div className="relative h-48 overflow-hidden">
+                  <img
+                    src={service.image}
+                    alt={service.title}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent" />
+                  <div className="absolute bottom-4 left-4 flex items-center justify-center w-12 h-12 rounded-lg bg-white/90 backdrop-blur-sm">
+                    <Icon className="w-6 h-6 text-primary" />
+                  </div>
                 </div>
-                <h3 className="text-xl font-semibold mb-3 text-foreground">{service.title}</h3>
-                <p className="text-muted-foreground">{service.description}</p>
+                <div className="p-6">
+                  <h3 className="text-xl font-semibold mb-3 text-foreground">{service.title}</h3>
+                  <p className="text-muted-foreground">{service.description}</p>
+                </div>
               </div>
             );
           })}

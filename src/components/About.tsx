@@ -1,8 +1,16 @@
 import { Award, Users, Clock } from "lucide-react";
+import trabalhoArtesanal from "@/assets/trabalho-artesanal.jpg";
 
 const About = () => {
   return (
-    <section id="sobre" className="py-20 bg-muted/30">
+    <section id="sobre" className="py-20 bg-muted/30 relative overflow-hidden">
+      <div className="absolute right-0 top-1/2 -translate-y-1/2 w-1/3 h-full opacity-10 hidden lg:block">
+        <img
+          src={trabalhoArtesanal}
+          alt="Trabalho artesanal"
+          className="w-full h-full object-cover"
+        />
+      </div>
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
