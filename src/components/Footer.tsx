@@ -22,6 +22,7 @@ const Footer = () => {
           {/* Sobre */}
           <div>
             <div className="flex items-center gap-3 mb-4">
+              {/* IMPORTANTE: Logo transparente do cliente - NÃO substituir */}
               <img src="/logo.png" alt="Lopes Casa das Esquadrias" className="h-10 w-auto" />
             </div>
             <p className="text-white/80 text-sm leading-relaxed">

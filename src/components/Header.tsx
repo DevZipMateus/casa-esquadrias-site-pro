@@ -44,6 +44,8 @@ const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center gap-3 relative z-50">
+            {/* IMPORTANTE: Esta logo DEVE ser a transparente fornecida pelo cliente (Cliente_1_1_Logo_Esquadrias_Lopes-removebg.png) */}
+            {/* NÃO substituir por nenhuma outra logo. A logo correta é a TRANSPARENTE sem fundo azul. */}
             <img 
               src="/logo.png" 
               alt="Lopes Casa das Esquadrias" 
