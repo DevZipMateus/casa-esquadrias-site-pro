@@ -22,7 +22,7 @@ const Footer = () => {
           {/* Sobre */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <img src="/logo.png" alt="Lopes Casa das Esquadrias" className="h-12" />
+              <img src="/logo.png" alt="Lopes Casa das Esquadrias" className="h-10 w-auto" />
             </div>
             <p className="text-white/80 text-sm leading-relaxed">
               A arte de abrir e fechar com qualidade! Fabricação artesanal de esquadrias de alumínio.
