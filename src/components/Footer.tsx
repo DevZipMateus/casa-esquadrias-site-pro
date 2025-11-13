@@ -76,12 +76,12 @@ const Footer = () => {
               <li className="flex items-start gap-2 text-sm">
                 <Phone className="w-4 h-4 mt-0.5 flex-shrink-0" />
                 <a
-                  href="https://wa.me/5511986113020"
+                  href="https://wa.me/5511911863020"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-white/80 hover:text-white transition-colors"
                 >
-                  (11) 98611-3020
+                  (11) 91186-3020
                 </a>
               </li>
               <li className="flex items-start gap-2 text-sm">
