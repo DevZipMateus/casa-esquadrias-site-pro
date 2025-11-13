@@ -45,12 +45,12 @@ const Contact = () => {
               <div>
                 <h3 className="font-semibold text-foreground mb-1">Telefone</h3>
                 <a
-                  href="https://wa.me/5511986113020"
+                  href="https://wa.me/5511911863020"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-primary transition-colors"
                 >
-                  (11) 98611-3020
+                  (11) 91186-3020
                 </a>
               </div>
             </div>
@@ -113,7 +113,7 @@ const Contact = () => {
               size="lg"
               className="bg-secondary hover:bg-secondary/90 text-secondary-foreground text-lg px-8 py-6"
             >
-              <a href="https://wa.me/5511986113020" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/5511911863020" target="_blank" rel="noopener noreferrer">
                 Falar no WhatsApp
               </a>
             </Button>

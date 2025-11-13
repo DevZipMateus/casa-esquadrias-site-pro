@@ -87,7 +87,7 @@ const Header = () => {
               Contato
             </button>
             <Button asChild className="bg-white hover:bg-white/90 text-[#22469a]">
-              <a href="https://wa.me/5511986113020" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/5511911863020" target="_blank" rel="noopener noreferrer">
                 Orçamento
               </a>
             </Button>
@@ -138,7 +138,7 @@ const Header = () => {
                 Contato
               </button>
               <Button asChild className="bg-white hover:bg-white/90 text-[#22469a] w-full">
-                <a href="https://wa.me/5511986113020" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/5511911863020" target="_blank" rel="noopener noreferrer">
                   Orçamento
                 </a>
               </Button>
